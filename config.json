@@ -1,6 +1,6 @@
 {
   "outdir": "./output",
-  "clientID": "cdd8b4b5-c7b8-466f-ad7b-c705fe0f5349",
+  "clientID": "0b99deaa-d058-4255-a5e1-21c9aae22df1",
   "mapping": {
     "us": "45.50.96.71",
     "uk": "51.89.255.67",
@@ -15,7 +15,7 @@
   "regionalize": false,
   "excludeGroups": false,
   "excludeChannels": false,
-  "uniqueClientid": false,
+  "uniqueClientid": true,
   "randomClientid": false,
   "refresh": 0,
   "xTvgUrl": false,
