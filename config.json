@@ -15,7 +15,7 @@
   "regionalize": false,
   "excludeGroups": false,
   "excludeChannels": false,
-  "uniqueClientid": true,
+  "uniqueClientid": false,
   "randomClientid": false,
   "refresh": 0,
   "xTvgUrl": false,
